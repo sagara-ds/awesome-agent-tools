@@ -94,6 +94,7 @@ Beyond our 40 hand-compared picks, a daily **GitHub Actions crawler** ([`.github
 - **Live Web Search UI:** **[sagara-ds.github.io/awesome-agent-tools](https://sagara-ds.github.io/awesome-agent-tools/)** *(instant search, 5-tier star filter, Hidden Gems toggle & 1-click AI Prompt / SkillSpector scan copy)*
 - **Browse all 14 domains:** [`registry/REGISTRY_INDEX.md`](./registry/REGISTRY_INDEX.md)
 - **Search locally in milliseconds (zero dependencies):**
+- **[ReMynd MCP](https://github.com/move37-com/remynd-mcp)** - MCP server for ReMynd — gives Claude Code, Codex, or any MCP agent access to local photographic memory stored on your computer by default.
   ```bash
   python scripts/search.py "illustrator"
   python scripts/search.py "rust" --hidden-gems
