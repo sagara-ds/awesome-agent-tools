@@ -97,5 +97,6 @@ File: [`categories/media-and-video.md`](./categories/media-and-video.md)
 
 | Tool | Repo | Type | Security Surface | AI Keywords | Best For |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **MartLLM** | `AL-Global-Org/martllm` | Media Generation Market + MCP | **Medium** (hosted endpoint, API key or OAuth, prepaid billing, remote inference) | `image generation`, `video generation`, `music`, `voiceover`, `model router`, `cost cap`, `mcp`, `prepaid api` | Generating media under a per-request hard cost ceiling via quote-then-generate |
 | **yt-dlp** | `yt-dlp/yt-dlp` | Media Downloader CLI | **Medium** (widely trusted CLI; downloads external media & invokes FFmpeg) | `video download`, `youtube`, `audio`, `subtitles`, `transcript`, `ffmpeg`, `cli`, `streaming` | Downloading videos, audio, and subtitles from 1,000+ websites |
 | **AutoClip** | `zhouxiaoka/autoclip` | AI Video Clipping Tool + MCP | **Medium** (local FFmpeg processing + LLM API key + MCP server) | `video clipping`, `shorts`, `reels`, `tiktok`, `highlights`, `captions`, `opusclip alternative`, `local-first` | Turning long videos or livestreams into captioned vertical shorts locally |
