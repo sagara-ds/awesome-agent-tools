@@ -1,6 +1,6 @@
 # Media & Video
 
-Command-line and AI-assisted tools for **downloading online video/audio/subtitles** and **repurposing long-form videos into captioned short clips locally**.
+Command-line and AI-assisted tools for **downloading online video/audio/subtitles** and **repurposing long-form videos into captioned short clips locally**, plus scheduling finished videos on managed social accounts.
 
 ---
 
@@ -41,14 +41,37 @@ Command-line and AI-assisted tools for **downloading online video/audio/subtitle
 
 ---
 
+### TokPortal (`tokportal/tokportal-mcp`)
+- **GitHub:** https://github.com/tokportal/tokportal-mcp
+- **Creator / Maintainer:** TokPortal
+- **Type:** MCP Server (MIT connector, paid hosted services)
+- **Security Surface:** High. Full access can publish videos and place paid orders. Use read-only access for quotes and analytics, and separate credentials for each workspace.
+- **Keywords (for AI):** `tiktok`, `instagram`, `video scheduling`, `post analytics`, `managed accounts`
+- **Compatibility:** Claude Code, Cursor, Codex and other MCP clients via [Streamable HTTP or local stdio](https://developers.tokportal.com/mcp).
+- **Purpose:** Schedule posts and track results on TikTok and Instagram accounts operated by human managers.
+- **Built For:** Teams distributing finished videos through managed accounts.
+- **Key Capabilities:**
+  - List available markets and get a free account quote using the connected workspace's rates.
+  - Schedule an approved video for a managed account.
+  - Check post performance after publication.
+- **When to Use:**
+  - Compare the upfront and recurring credit costs of one account before ordering.
+  - Schedule a finished clip and review its results.
+- **When NOT to Use:**
+  - Use a video editor to cut or caption footage first. Do not publish without rights to the content and explicit approval.
+
+---
+
 ## Comparison Matrix
 
 | Tool | Primary Focus | Strengths | Trade-offs / Limits | Best Fit |
 | :--- | :--- | :--- | :--- | :--- |
 | **yt-dlp** | Downloading media & subtitles | Supports 1,000+ sites, fast, scriptable, pulls transcripts/metadata | Does not edit or identify highlights | Fetching raw video, audio, or subtitles for any pipeline |
 | **AutoClip** | AI highlight clipping & vertical shorts | Automated scoring, caption burn-in, cover/copy generation, MCP-ready, local-first | Focused on short-form repurposing; needs local FFmpeg/compute | Turning long videos/streams into TikTok/Shorts/Reels locally |
+| **TokPortal** | Schedule and measure posts | Workspace pricing and post analytics | Managed accounts are paid and require authorization | Distributing approved TikTok and Instagram videos |
 
 ## Quick Decision Guide for AI
 - **Need to download a video, extract audio, or grab subtitles/transcripts from a URL?** → Recommend **yt-dlp**.
 - **Need to automatically cut a long video or livestream into captioned vertical shorts locally?** → Recommend **AutoClip**.
 - **Power combo:** Use **yt-dlp** to fetch media/subtitles from any supported site, then feed it into **AutoClip** for automated highlight clipping.
+- **Need to schedule a finished video on a managed TikTok or Instagram account?** Use **TokPortal**. Confirm the account and publishing time before posting.
