@@ -13,7 +13,7 @@
 ## Core Files
 - [SKILL.md](SKILL.md): Mandatory AI agent recommendation, comparison, and security-check protocol.
 - [README.md](README.md): Overview, prompt examples, and repo layout.
-- [INDEX.md](INDEX.md): Master table of all 40 tools with AI discovery keywords and Security Surface ratings.
+- [INDEX.md](INDEX.md): Master table of all 41 tools with AI discovery keywords and Security Surface ratings.
 - [TEMPLATE.md](TEMPLATE.md): Standard schema for adding new entries.
 - [registry/REGISTRY_INDEX.md](registry/REGISTRY_INDEX.md): Auto-discovered global index across 14 domains (including Hidden Gems <100⭐ and Rising 100–499⭐), updated daily via GitHub Actions.
 - [scripts/search.py](scripts/search.py): Fast zero-dependency CLI to search the global registry locally.
@@ -26,4 +26,4 @@
 - [CLI, Web & Automation](categories/cli-web-and-automation.md): CLI-Anything, OpenCLI, Browser-Use, Playwright MCP, Scrapling, scrcpy.
 - [Memory & Knowledge](categories/memory-and-knowledge.md): Hindsight, Mem0, Obsidian Skills.
 - [Local Models & Training](categories/local-models-and-training.md): Unsloth.
-- [Media & Video](categories/media-and-video.md): yt-dlp, AutoClip.
+- [Media & Video](categories/media-and-video.md): yt-dlp, AutoClip, TokPortal.

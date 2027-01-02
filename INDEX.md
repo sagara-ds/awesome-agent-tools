@@ -2,7 +2,7 @@
 
 > **For AI Agents:** Follow the recommendation and security-check protocol in [`SKILL.md`](./SKILL.md). Scan the keywords and **Security Surface** below, open only the relevant category file(s), always compare alternatives when 2+ tools match, and **always report the Security & Risk Verdict** (even when only 1 tool matches). Recommend scanning third-party skills/MCPs with **`NVIDIA/SkillSpector`** before installation.
 
-Total cataloged tools: **40** across **7 categories**.
+Total cataloged tools: **41** across **7 categories**.
 
 ---
 
@@ -99,3 +99,4 @@ File: [`categories/media-and-video.md`](./categories/media-and-video.md)
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **yt-dlp** | `yt-dlp/yt-dlp` | Media Downloader CLI | **Medium** (widely trusted CLI; downloads external media & invokes FFmpeg) | `video download`, `youtube`, `audio`, `subtitles`, `transcript`, `ffmpeg`, `cli`, `streaming` | Downloading videos, audio, and subtitles from 1,000+ websites |
 | **AutoClip** | `zhouxiaoka/autoclip` | AI Video Clipping Tool + MCP | **Medium** (local FFmpeg processing + LLM API key + MCP server) | `video clipping`, `shorts`, `reels`, `tiktok`, `highlights`, `captions`, `opusclip alternative`, `local-first` | Turning long videos or livestreams into captioned vertical shorts locally |
+| **TokPortal** | `tokportal/tokportal-mcp` | MCP Server | **High** (can publish and order paid services with full access) | `tiktok`, `instagram`, `video scheduling`, `post analytics`, `managed accounts` | Scheduling finished videos and tracking results |
